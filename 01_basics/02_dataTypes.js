@@ -64,3 +64,56 @@ gameCounter++
 console.log(gameCounter); // 101
 gameCounter--
 console.log(gameCounter); // 100
+
+// *********************COMPARISON OPERATORS*********************
+// let a = 2
+// let b = "2"  
+// console.log(a == b); // true
+// console.log(a === b); // false
+// console.log(a != b); // false
+// console.log(a !== b); // true   
+
+
+
+  // PRIMITIVE DATA TYPES
+  // 1. Number
+  // 2. String
+  // 3. Boolean
+  // 4. Null
+  // 5. Undefined
+  // 6. Symbol
+//   BIGINT
+const primitiveScore = 100
+const scorevalue =100.00
+
+const isLoggedIn = false
+const outsideTemp = null
+let userEmail; // undefined
+
+const id = Symbol('123')
+const anotherId = Symbol('123')
+console.log(id === anotherId); // false
+const bigNumber = 1234567890123456789012345678901234567890n
+
+
+  // REFERENCE DATA TYPES (NON-PRIMITIVE DATA TYPES)
+  // 1. Object
+  let myObj = {
+    name: "ayush",
+    age: 20,
+  }
+  console.log(myObj.name); // ayush
+  console.log(myObj.age); // 20
+
+  // 2. Array
+
+   const heros = ["krishh", "naagraj", "batman", "superman"]
+
+ // 3. Function
+
+const myFunction = function() {
+  console.log("hello world");
+}
+myFunction() // hello world
+
+console.log(typeof myFunction); // function
