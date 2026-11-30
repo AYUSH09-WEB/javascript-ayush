@@ -17,3 +17,17 @@ let isStudent = true; // boolean
 
 // object; // object
 console.log(typeof isStudent); //
+
+
+// coversion of datatypes
+let score = "123abcd"
+console.log(typeof score); // number
+let valueInNumber = Number(score)
+console.log( valueInNumber); // number
+
+
+// '33' => 33
+// '33.99' => 33.99
+// 'hello' => NaN
+// 1=> true , 0 => false
+// "" => false , "ayush" => true
